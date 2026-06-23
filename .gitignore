@@ -1,0 +1,13 @@
+.venv/
+venv/
+
+csv/
+faiss_index/
+log/
+
+.env
+
+__pycache__/
+*.pyc
+
+.idea/
